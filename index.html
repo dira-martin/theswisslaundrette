@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Swiss Laundrette | 24/7 Self-Service Laundromat Coopers Plains</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Premium 24/7 self-service laundromat in Coopers Plains, Brisbane. Equipped with high-performance Speed Queen washers & dryers. Easy card, phone, or coin payments.">
+    <meta name="keywords" content="laundromat, self-service laundry, Coopers Plains, Brisbane, Speed Queen, 24/7 laundry, washing machine, dryer">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --swiss-red: #A8232A;
+            --swiss-red-hover: #8C1C22;
+            --alpine-blue-light: #F0F5FA;
+            --alpine-blue-medium: #D9E6F2;
+            --accent-teal: #2EC4B6;
+            --accent-teal-soft: rgba(46, 196, 182, 0.1);
+            --dark-navy: #1E293B;
+            --text-gray: #64748B;
+            --white: #FFFFFF;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow: 0 10px 30px -10px rgba(30, 41, 59, 0.1);
+            --shadow-lg: 0 20px 40px -15px rgba(30, 41, 59, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--alpine-blue-light);
+            color: var(--dark-navy);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero / Header Section */
+        header {
+            background: linear-gradient(135deg, var(--white) 0%, var(--alpine-blue-medium) 100%);
+            padding: 20px 0;
+            border-bottom: 4px solid var(--swiss-red);
+            position: relative;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .banner-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            margin-bottom: 25px;
+            transition: var(--transition);
+        }
+
+        .banner-img:hover {
+            transform: scale(1.01);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .logo-img {
+            max-width: 320px;
+            height: auto;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .badge-247 {
+            background-color: var(--swiss-red);
+            color: var(--white);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 12px rgba(168, 35, 42, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* Main Container */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Welcome Section Grid */
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            margin-bottom: 50px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .welcome-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .welcome-text h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--swiss-red);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .welcome-text p {
+            font-size: 1.15rem;
+            color: var(--text-gray);
+            margin-bottom: 25px;
+        }
+
+        .location-banner {
+            background-color: var(--white);
+            border-left: 5px solid var(--accent-teal);
+            padding: 20px;
+            border-radius: 0 16px 16px 0;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .location-banner h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--dark-navy);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .location-banner h3 i {
+            color: var(--accent-teal);
+        }
+
+        .location-banner p {
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        .interior-preview {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 6px solid var(--white);
+            transition: var(--transition);
+        }
+
+        .interior-preview:hover {
+            transform: translateY(-5px);
+        }
+
+        .interior-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Features Section */
+        .features-section {
+            background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(240,245,250,0.8) 100%);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            margin-bottom: 50px;
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--dark-navy);
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--swiss-red);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.03);
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-teal-soft);
+        }
+
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--alpine-blue-light);
+            color: var(--swiss-red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px;
+            transition: var(--transition);
+        }
+
+        .card:hover .card-icon {
+            background-color: var(--swiss-red);
+            color: var(--white);
+            transform: rotateY(180deg);
+        }
+
+        .card h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .card ul {
+            list-style: none;
+            text-align: left;
+            padding: 0 10px;
+        }
+
+        .card ul li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.05rem;
+        }
+
+        .card ul li i {
+            color: var(--accent-teal);
+        }
+
+        /* Payment & Conveniences Section */
+        .info-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .info-split {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-box {
+            background-color: var(--white);
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .info-box h2 {
+            font-size: 1.75rem;
+            color: var(--dark-navy);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .info-box h2 i {
+            color: var(--swiss-red);
+        }
+
+        .info-box p {
+            color: var(--text-gray);
+            margin-bottom: 20px;
+        }
+
+        .payment-methods {
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .pay-method {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+            background-color: var(--alpine-blue-light);
+            border-radius: 16px;
+            transition: var(--transition);
+        }
+
+        .pay-method:hover {
+            background-color: var(--alpine-blue-medium);
+            transform: scale(1.05);
+        }
+
+        .pay-method i {
+            font-size: 1.8rem;
+            color: var(--accent-teal);
+            margin-bottom: 8px;
+        }
+
+        .pay-method span {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Socials & Connect Section */
+        .connect-section {
+            background: linear-gradient(135deg, var(--swiss-red) 0%, var(--swiss-red-hover) 100%);
+            color: var(--white);
+            border-radius: 24px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .connect-section h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .connect-section p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .qr-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .qr-card {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 20px;
+            color: var(--dark-navy);
+            width: 200px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .qr-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .qr-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .qr-card span {
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .qr-card.fb span i { color: #1877F2; }
+        .qr-card.ig span i { color: #E1306C; }
+
+        /* Contact Details Footer Bar */
+        footer {
+            margin-top: 60px;
+            padding: 30px 20px;
+            background-color: var(--dark-navy);
+            color: var(--white);
+            text-align: center;
+            border-radius: 24px 24px 0 0;
+        }
+
+        .footer-details {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .footer-details a {
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-details a:hover {
+            color: var(--accent-teal);
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Hero -->
+    <header>
+        <div class="header-container">
+            <img src="FINALSignAboveShop.png" alt="The Swiss Laundrette Alpine Banner" class="banner-img">
+            <img src="Asset 1 (1).png" alt="The Swiss Laundrette Logo" class="logo-img">
+            <div>
+                <span class="badge-247">
+                    <i class="fa-solid fa-clock"></i> Open 7 Days / 24 Hours
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Welcome Section -->
+        <section class="welcome-grid">
+            <div class="welcome-text">
+                <h1>Fresh, Clean, and Ready When You Are.</h1>
+                <p>Welcome to <strong>The Swiss Laundrette</strong>, your premium, self-service laundry hub in Coopers Plains. We make laundry day simple, fast, and convenient with top-tier equipment and a clean, comfortable space.</p>
+                
+                <a href="#visit" style="display: inline-block; background-color: var(--accent-teal); color: var(--white); padding: 12px 28px; border-radius: 50px; font-weight: 600; text-decoration: none; box-shadow: 0 4px 12px rgba(46, 196, 182, 0.2); transition: var(--transition);">
+                    <i class="fa-solid fa-map-location-dot" style="margin-right: 8px;"></i> Find Us On Map
+                </a>
+            </div>
+            <div class="interior-preview">
+                <img src="IMG_5885.jpeg" alt="Inside The Swiss Laundrette Coopers Plains">
+            </div>
+        </section>
+
+        <!-- Our Machinery -->
+        <section class="features-section">
+            <h2 class="section-title">Our Premium Machinery</h2>
+            <div class="cards-grid">
+                
+                <!-- Card 1: Top Loaders -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                    <h3>Top Loaders</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 15px;">Perfect for your regular daily washing needs.</p>
+                    <ul>
+                        <li><i class="fa-solid fa-circle-check"></i> 7 x 6.5 kg Capacity</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Fast Wash Cycles</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Speed Queen Quality</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Front Loaders -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-fill-drip"></i>
+                    </div>
+                    <h3>Heavy Duty Loaders</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 15px;">Ideal for blankets, doonas, and bulk items.</p>
+                    <ul>
+                        <li><i class="fa-solid fa-circle-check"></i> 2 x 13 kg Front Loaders</li>
+                        <li><i class="fa-solid fa-circle-check"></i> High Extraction Speed</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Deep Fiber Cleaning</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Dryers -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-temperature-high"></i>
+                    </div>
+                    <h3>High-Efficiency Dryers</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 15px;">Get dry, fluffy laundry in minutes.</p>
+                    <ul>
+                        <li><i class="fa-solid fa-circle-check"></i> 6 x Speed Queen Dryers</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Adjustable Temperature</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Large Capacity Drums</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Payment & Convenience Info -->
+        <section class="info-split">
+            
+            <div class="info-box">
+                <h2><i class="fa-solid fa-credit-card"></i> Easy Payment Options</h2>
+                <p>No coins? No problem! We offer multiple, modern ways to pay so you can get your wash started in seconds.</p>
+                <div class="payment-methods">
+                    <div class="pay-method">
+                        <i class="fa-solid fa-qrcode"></i>
+                        <span>Scan Phone</span>
+                    </div>
+                    <div class="pay-method">
+                        <i class="fa-solid fa-credit-card"></i>
+                        <span>Credit Cards</span>
+                    </div>
+                    <div class="pay-method">
+                        <i class="fa-solid fa-coins"></i>
+                        <span>Coins</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h2><i class="fa-solid fa-mug-hot"></i> While You Wait</h2>
+                <p>Located in the heart of Coopers Plains Plaza, you can run your errands or relax while your laundry is being taken care of:</p>
+                <ul style="list-style: none; padding-left: 5px;">
+                    <li style="margin-bottom: 8px;"><i class="fa-solid fa-parking" style="color: var(--swiss-red); margin-right: 10px;"></i> Plenty of Free Parking</li>
+                    <li style="margin-bottom: 8px;"><i class="fa-solid fa-coffee" style="color: var(--swiss-red); margin-right: 10px;"></i> Cozy local cafes & bakery nearby</li>
+                    <li style="margin-bottom: 8px;"><i class="fa-solid fa-scissors" style="color: var(--swiss-red); margin-right: 10px;"></i> Barber, medical centres & retail shops steps away</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Find Us (Map & Address) -->
+        <section id="visit" class="features-section" style="margin-bottom: 50px;">
+            <h2 class="section-title">Visit The Swiss Laundrette</h2>
+            <div class="location-grid">
+                <!-- Left: Address & Directions -->
+                <div>
+                    <h3 style="font-size: 1.4rem; font-weight: 600; margin-bottom: 15px; color: var(--swiss-red);">
+                        <i class="fa-solid fa-map-location-dot"></i> Coopers Plains Plaza
+                    </h3>
+                    <p style="font-size: 1.1rem; color: var(--text-gray); margin-bottom: 20px;">
+                        We are located in the plaza with easy storefront access and loads of free parking. Drop your wash off and grab a coffee next door!
+                    </p>
+                    <div style="background-color: var(--white); padding: 20px; border-radius: 16px; border-left: 5px solid var(--accent-teal); box-shadow: var(--shadow); margin-bottom: 25px;">
+                        <p style="font-weight: 600; margin-bottom: 5px; color: var(--dark-navy);">Address:</p>
+                        <p style="font-size: 1.05rem; margin-bottom: 15px; color: var(--text-gray);">123 Orange Grove Road, Coopers Plains, QLD 4108</p>
+                        <p style="font-weight: 600; margin-bottom: 5px; color: var(--dark-navy);">Hours:</p>
+                        <p style="font-size: 1.05rem; color: var(--text-gray);">Open 24 hours a day, 7 days a week</p>
+                    </div>
+                    <a href="https://www.google.com/maps/place/123+Orange+Grove+Rd,+Coopers+Plains+QLD+4108/@-27.5623035,153.0335035,17z" target="_blank" style="display: inline-block; background-color: var(--swiss-red); color: var(--white); padding: 12px 28px; border-radius: 50px; font-weight: 600; text-decoration: none; box-shadow: 0 4px 12px rgba(168, 35, 42, 0.3); transition: var(--transition);">
+                        <i class="fa-solid fa-route" style="margin-right: 8px;"></i> Open in Google Maps
+                    </a>
+                </div>
+                <!-- Right: Interactive Map -->
+                <div style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg); border: 6px solid var(--white); height: 350px; position: relative;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3536.852317180164!2d153.03131487625807!3d-27.562303476265977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b91448b4e72390f%3A0xc4f901cb009cc0cf!2s123%20Orange%20Grove%20Rd%2C%20Coopers%20Plains%20QLD%204108!5e0!3m2!1sen!2sau!4v1688267252000!5m2!1sen!2sau" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Connect (QR Codes) -->
+        <section class="connect-section">
+            <h2>Connect With Us Online</h2>
+            <p>Scan or click the codes below to visit our social pages for updates, community stories, and discounts!</p>
+            <div class="qr-container">
+                
+                <a href="https://www.facebook.com/people/Swiss-Laundrette/pfbid02KYRPd98cabC6Z17g7LMHcm2iAn5X1pjMC3jZ9daVaJ31voN83fJhu1Kj3RjgARxHl/#" target="_blank" style="text-decoration: none;">
+                    <div class="qr-card fb">
+                        <img src="Facebook_qr-code.png" alt="Facebook QR Code">
+                        <span><i class="fa-brands fa-facebook"></i> Facebook <br><small style="font-size: 0.75rem; opacity: 0.7;">(Click to visit)</small></span>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/theswisslaundrette/" target="_blank" style="text-decoration: none;">
+                    <div class="qr-card ig">
+                        <img src="Instagram_qr-code.png" alt="Instagram QR Code">
+                        <span><i class="fa-brands fa-instagram"></i> Instagram <br><small style="font-size: 0.75rem; opacity: 0.7;">(Click to visit)</small></span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Details -->
+    <footer>
+        <div class="footer-details">
+            <a href="https://maps.google.com/?q=123+Orange+Grove+Road+Coopers+Plains+Brisbane" target="_blank">
+                <i class="fa-solid fa-map-location-dot"></i> 123 Orange Grove Road, Coopers Plains, QLD 4108
+            </a>
+            <a href="mailto:theswisslaundrette@gmail.com">
+                <i class="fa-solid fa-envelope"></i> theswisslaundrette@gmail.com
+            </a>
+        </div>
+        <p class="copy">&copy; 2026 The Swiss Laundrette. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
